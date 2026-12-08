@@ -1,68 +1,113 @@
 <!DOCTYPE html>
-<html data-bs-theme="dark" lang="en">
+<!--
+    TEMPORARY "RETURNING SOON" PAGE
+    The full website is saved on the `full-site` branch and the `full-site-2026-12-08` tag.
+    To bring the full site back:  git checkout full-site-2026-12-08 -- index.html
+-->
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;>">
-    <title>Home - KC Rose Photography</title>
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KC Rose Photography - We'll Be Back Soon</title>
+    <meta name="description" content="KC Rose Photography is taking a little pause. We'll be back soon!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cabin:700&amp;display=swap">
-    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
-    <link rel="stylesheet" href="assets/css/bss-overrides.css">
-    <link rel="stylesheet" href="assets/css/custom.css">
-    <link rel="stylesheet" href="assets/css/Features-Cards-icons.css">
-    <link rel="stylesheet" href="assets/css/Menu-dropdown-xl.css">
+    <style>
+        * { box-sizing: border-box; }
+
+        html, body { height: 100%; margin: 0; }
+
+        body {
+            font-family: "Lora", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            color: #fff;
+            background-color: #000;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('assets/img/kcbkround.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hold {
+            min-height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 48px 16px;
+            text-align: center;
+        }
+
+        .hold-inner { max-width: 760px; }
+
+        h1 {
+            font-weight: 700;
+            font-style: italic;
+            font-size: clamp(36px, 7vw, 64px);
+            line-height: 1.15;
+            margin: 0 0 28px;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+        }
+
+        p {
+            font-style: italic;
+            font-size: clamp(18px, 2.6vw, 24px);
+            line-height: 1.6;
+            margin: 0 0 20px;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+        }
+
+        .social {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 32px;
+        }
+
+        .social a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 22px;
+            border-radius: 6px;
+            background: #ffc107;
+            color: #fff;
+            font-weight: 700;
+            font-size: 18px;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .social a:hover, .social a:focus-visible { background: #e0a800; }
+
+        .social svg { width: 20px; height: 20px; flex-shrink: 0; }
+
+        .signoff { margin-top: 36px; font-size: 16px; opacity: 0.85; }
+    </style>
 </head>
 
-<body id="page-top" data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="77">
-    <nav class="navbar navbar-expand-md fixed-top" id="mainNav">
-        <div class="container"><a class="navbar-brand" href="#">KC Rose Photography</a><button data-bs-toggle="collapse" class="navbar-toggler" data-bs-target="#navbarResponsive" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation" value="Menu"><i class="fa fa-bars"></i></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item nav-link"><a class="nav-link active" href="#about" style="background: rgba(255,255,255,0);text-decoration:  underline;">About</a></li>
-                    <li class="nav-item nav-link"><a class="nav-link active" href="involvement.html" style="background: rgba(255,255,255,0);text-decoration:  underline;">Community</a></li>
-                    <li class="nav-item nav-link"><a class="nav-link" href="contact.html" style="text-decoration:  underline;">contact</a></li>
-                </ul>
-                <div id="Menu-dropdown-xl" class="pulldown">
-                    <div id="dropdown1" class="subnav">
-                        <div class="subnav-content"><a href="#">Involvement</a><a href="#">Events</a></div>
-                    </div>
-                </div>
+<body>
+    <main class="hold">
+        <div class="hold-inner">
+            <h1>We'll Be Back Soon!</h1>
+            <p>KC Rose Photography is taking a little pause while we focus on some exciting things behind the scenes.</p>
+            <p>Thank you for your continued support! We look forward to sharing more with you soon.</p>
+            <p>In the meantime, feel free to connect with us on social media for updates and to get in touch!</p>
+
+            <div class="social">
+                <a href="https://www.instagram.com/kc_rosephotography/" target="_blank" rel="noopener" aria-label="KC Rose Photography on Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"></path></svg>
+                    Instagram
+                </a>
+                <a href="https://www.facebook.com/kristen.destevens" target="_blank" rel="noopener" aria-label="KC Rose Photography on Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"></path></svg>
+                    Facebook
+                </a>
             </div>
+
+            <p class="signoff">— KC Rose Photography</p>
         </div>
-    </nav>
-    <header class="masthead" style="background-image:url('assets/img/kcbkround.jpg');">
-        <div class="intro-body">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 mx-auto">
-                        <p class="intro-text" style="font-size: 32px;"><br><em>Explore the emotions captured in my photos. See what I saw. Feel what I felt in those moments. If one speaks to you, take a small part of me with you and find your peace. Just breathe.</em><br>— KC<br><a class="btn btn-primary btn-lg" role="button" style="background: var(--bs-warning);color: rgb(255,255,255);border-radius: 6px;border-color: var(--bs-warning);" href="https://kcrosephoto.printful.me/"><span style="text-decoration: underline;">Shop Now</span></a><br></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-    <section class="text-center content-section" id="about" style="padding: 119px 0px;background: #000000;color: var(--bs-carousel-indicator-active-bg);">
-        <div class="container">
-            <div class="row">
-                <div class="col"><img class="img-fluid" width="564" height="640" src="assets/img/image1.jpeg"></div>
-                <div class="col-lg-8 mx-auto">
-                    <h2>About The Photographer</h2>
-                    <p style="color: rgb(255,255,255);"><br>Kristen “KC” is a photographer based in the Adirondacks of New York, inspired by the region’s vast landscapes and abundant wildlife. Living among mountains, forests, and waterways, she is motivated by a deep love for the outdoors and a desire to capture quiet moments in nature. Through her photography, KC shares the beauty, serenity, and wild character of the Adirondacks, inviting others to experience the area as she sees it.<br><br></p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <div></div>
-    <footer style="background: #000000;color: #ffffff;">
-        <div class="container text-center">
-            <p>Copyright ©&nbsp;KC Rose Photography 2026</p>
-        </div>
-    </footer>
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/js/grayscale.js"></script>
+    </main>
 </body>
 
 </html>
